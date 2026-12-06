@@ -58,3 +58,6 @@ possible improvements
 
 adding 4 Leds to make it a proper Simon says game 
 getting it to play a little song intead of just tones 
+
+this project was done by graham and Aiden 
+
