@@ -213,9 +213,9 @@ printStartPrompt();
 }
 
 void loop() {
-//if (areStartButtonsPressed()) {
+if (areStartButtonsPressed()) {
 delay(FEEDBACK_FLASH_MS);
 waitForButtonRelease();
 playSimonSaysSession();
-//}
+}
 }
