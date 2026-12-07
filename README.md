@@ -1,7 +1,7 @@
 This is our two input Simon says game, the Arduino will output a sequence of blinking lights then you the player presses the buttons in the same sequence.
 The game adds more inputs to each subsequent sequence each time you win a round.
 
-# Tinkercad sim
+# Tinkercad Sim
 https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?sharecode=GKQFjALNSe1bd5PRH9_QLvlSMbHzMSpT6qP59EWEdAI 
 
 
@@ -10,7 +10,7 @@ https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?shareco
 -Buzzer beeps whenever an input is detected or an output is given 
 -We have a countdown sequence for starting the game so you are not surprised by the game starting.
 
-# Materials used 
+# Materials Used 
 - 1 Arduino Uno 
 - 1 Breadboard 
 - 2 Pushbuttons 
