@@ -58,7 +58,7 @@ Getting the sequence correct lets you move on to the next level, but be careful!
 - playSimonSaysSession()	Controls the overall game progression.
 
 
- # possible improvements 
+ # Possible Improvements 
 
 -Adding 4 LED's to make it a proper Simon says game. 
 
