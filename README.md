@@ -1,6 +1,10 @@
 This is our two input Simon says game, the Arduino will output a sequence of blinking lights then you the player presses the buttons in the same sequence.
 The game adds more inputs to each subsequent sequence each time you win a round.
 
+Tinkercad sim
+https://www.tinkercad.com/things/09RTaKdh2HJ-fantabulous-curcan-bruticus?sharecode=GKQFjALNSe1bd5PRH9_QLvlSMbHzMSpT6qP59EWEdAI 
+
+
 Some Unique Features 
 -Customizable max level by changing the const on line 12
 -Buzzer beeps whenever an input is detected or an output is given 
